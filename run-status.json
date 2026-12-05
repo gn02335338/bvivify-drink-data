@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-04T01:38:00Z",
-  "taipeiDate": "2026-12-04",
+  "checkedAt": "2026-12-05T01:30:00Z",
+  "taipeiDate": "2026-12-05",
   "status": "no_new_data",
   "newRecords": 0,
   "newCustomRecords": 0,
-  "sourceCount": 3,
+  "sourceCount": 0,
   "publicationVerified": true,
-  "reason": "已讀最新完整目錄、研究輪替與正式資料。搜尋星巴克、路易莎、cama、CITY CAFE、Let’s Café及50嵐、麻古、龜記、cama的近期原帖；實讀3篇，咖啡候選為舊文或活動式推廣。可不可聯名原帖雖可對應菜單，但驗證器確認同原帖同杯已收錄，故不重複新增。空POST同步與正式讀回正常。",
+  "reason": "已讀最新完整目錄、研究輪替與正式資料。搜尋星巴克、路易莎、cama、CITY CAFE、Let’s Café及50嵐、麻古、龜記、cama的近期原帖；結果為新聞、公告、優惠或舊文，未出現可實讀收錄的第一手近期實喝或近30日可核客製配方。空POST同步與正式讀回正常。",
   "recentCoffee7Threads": 0,
   "recentCoffee30Threads": 6,
   "coffeeCoverage": {
@@ -17,15 +17,11 @@
       "citycafe",
       "letscafe"
     ],
-    "read": [
-      "starbucks",
-      "louisa",
-      "cama"
-    ],
+    "read": [],
     "qualified": []
   },
   "recentCustom7Threads": 0,
-  "recentCustom30Threads": 5,
+  "recentCustom30Threads": 4,
   "customBrandCoverage": {
     "searched": [
       "50lan",
@@ -33,14 +29,12 @@
       "guiji",
       "cama"
     ],
-    "read": [
-      "cama"
-    ],
+    "read": [],
     "qualified": []
   },
   "datesCorrected": 0,
   "recent7Threads": 0,
-  "recent30Threads": 14,
+  "recent30Threads": 13,
   "unknownDateThreads": 52,
   "dateChecks": []
 }
