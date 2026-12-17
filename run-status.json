@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-16T01:34:53Z",
-  "taipeiDate": "2026-12-16",
+  "checkedAt": "2026-12-17T01:30:58Z",
+  "taipeiDate": "2026-12-17",
   "status": "no_new_data",
   "newRecords": 0,
   "newCustomRecords": 0,
   "sourceCount": 0,
   "publicationVerified": true,
-  "reason": "已讀最新完整目錄、研究輪替與正式資料。搜尋星巴克、路易莎、cama、CITY CAFE、Let’s Café及50嵐、麻古、龜記、cama近期候選；結果為新品或優惠新聞、轉貼、舊活動、黑名單彙整、徵才、留言或婚禮轉述，無可實讀收錄的第一手近期實喝或近30日可核客製配方。空POST同步與正式讀回正常。",
+  "reason": "已讀最新完整目錄、研究輪替與正式資料。搜尋星巴克、路易莎、cama、CITY CAFE、Let’s Café及50嵐、麻古、龜記、cama近期候選；結果為店內環境或消費糾紛、新聞轉貼、舊文、徵才、留言或轉述，無可實讀收錄的第一手近期實喝或近30日可核客製配方。空POST同步與正式讀回正常。",
   "recentCoffee7Threads": 0,
-  "recentCoffee30Threads": 3,
+  "recentCoffee30Threads": 2,
   "coffeeCoverage": {
     "searched": [
       "starbucks",
@@ -21,7 +21,7 @@
     "qualified": []
   },
   "recentCustom7Threads": 0,
-  "recentCustom30Threads": 1,
+  "recentCustom30Threads": 0,
   "customBrandCoverage": {
     "searched": [
       "50lan",
@@ -34,7 +34,7 @@
   },
   "datesCorrected": 0,
   "recent7Threads": 0,
-  "recent30Threads": 6,
+  "recent30Threads": 3,
   "unknownDateThreads": 52,
   "dateChecks": []
 }
