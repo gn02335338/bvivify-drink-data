@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-25T01:29:40Z",
-  "taipeiDate": "2026-12-25",
+  "checkedAt": "2026-12-26T01:28:28Z",
+  "taipeiDate": "2026-12-26",
   "status": "no_new_data",
   "newRecords": 0,
   "newCustomRecords": 0,
-  "sourceCount": 1,
+  "sourceCount": 2,
   "publicationVerified": true,
-  "reason": "已讀完整資料、研究輪替與正式端點；搜尋星巴克、路易莎、cama、CITY CAFE、Let’s Café及50嵐、麻古、龜記、cama。近期候選為優惠、轉述、非品項或已超過30日。實讀1篇未知日期舊原帖，未見可核主文發布日，未推定日期；同步讀回正常。",
+  "reason": "已讀完整資料、研究輪替與正式端點；搜尋星巴克、路易莎、cama、CITY CAFE、Let’s Café及50嵐、麻古、龜記、cama。近期候選為優惠、員工貼文、非標準品項或已超過30日。實讀2篇未知日期舊原帖，未見可核主文發布日，未推定日期；同步讀回正常。",
   "recentCoffee7Threads": 0,
   "recentCoffee30Threads": 0,
   "coffeeCoverage": {
@@ -39,9 +39,15 @@
   "dateChecks": [
     {
       "platform": "Dcard",
-      "url": "https://www.dcard.tw/f/food/p/234509237",
+      "url": "https://www.dcard.tw/f/boba/p/237813583",
       "date": null,
-      "dateEvidence": "已開啟原主文核對；頁面未呈現可對應主文的完整原始發布日期或 datePublished，僅有留言時間，故保留未知日期。"
+      "dateEvidence": "已開啟原主文核對；頁面未提供可對應主文的完整原始發布日期或 datePublished，僅有內容與延後留言，故保留未知日期。"
+    },
+    {
+      "platform": "Dcard",
+      "url": "https://www.dcard.tw/f/boba/p/237117824",
+      "date": null,
+      "dateEvidence": "已開啟原主文核對；頁面未提供可對應主文的完整原始發布日期或 datePublished，僅有更新內容與留言時間，故保留未知日期。"
     }
   ]
 }
